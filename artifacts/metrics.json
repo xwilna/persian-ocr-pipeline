@@ -1,0 +1,15 @@
+{
+  "data": "synthetic: Persian lines rendered with PIL, then noise + 3.0deg skew",
+  "font_used": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf",
+  "tesseract_available": false,
+  "applied_skew_deg": 3.0,
+  "estimated_skew_deg": 3.0,
+  "skew_estimation_error_deg": 0.0,
+  "otsu_threshold": 164,
+  "ink_ratio_after_preprocessing": 0.0352,
+  "ocr_output": "SIMULATED confusions (no Tesseract here) - metrics exercise only",
+  "cer_before_normalization": 0.1967,
+  "cer_after_normalization": 0.0055,
+  "wer_before_normalization": 0.75,
+  "wer_after_normalization": 0.0625
+}

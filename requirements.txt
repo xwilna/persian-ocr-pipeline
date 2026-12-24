@@ -1,0 +1,7 @@
+# Core preprocessing / normalization / metrics (CPU only):
+numpy>=1.26
+Pillow>=10.0
+pytest>=8.0
+# OCR engine wrapper (also needs the tesseract binary + fas language data,
+# see src/ocr/engine.py). Guarded import; not needed for tests/CI:
+pytesseract>=0.3.13
